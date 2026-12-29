@@ -4,12 +4,13 @@
 
 ## Issue
 
-Fixes broomfieldtechnologies/heal#
+Refs broomfieldtechnologies/heal#
 
 <!--
 Put the heal issue number after the # above.
-- "Fixes" closes the issue when this pull request is merged into the repo's default branch.
-- If this pull request does not finish the issue, write "Refs broomfieldtechnologies/heal#123" instead.
+- Or simply put heal-123 in your branch name: the Board automation links it for you.
+- The issue closes by itself when all of its pull requests are merged. Please don't use "Fixes"
+  (GitHub would close the issue on the first merge).
 -->
 
 ## How was it tested?
